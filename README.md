@@ -15,14 +15,14 @@ This project uses a movie dataset and a precomputed similarity matrix to recomme
 
 **Project Files**
 
-|               File                |         Description           |
+File --> Description
 
-| App.py                            | Streamlit application         |
-| Credits.csv                       | Movie credits dataset         |
-| Movies.csv                        | Movie dataset                 |
-| Movie_Recomendation_Model.ipynb   | Model development notebook    |
-| movies.pkl                        | Processed movie data          |
-| similarity.pkl                    | Precomputed similarity matrix |
+App.py                            --> Streamlit application         
+Credits.csv                       --> Movie credits dataset         
+Movies.csv                        --> Movie dataset                 
+Movie_Recomendation_Model.ipynb   --> Model development notebook    
+movies.pkl                        --> Processed movie data          
+similarity.pkl                    --> Precomputed similarity matrix 
 
 **How It Works**
 
